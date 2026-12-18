@@ -1,17 +1,23 @@
 {
   "name": "@nestjs/core",
-  "version": "9.4.0",
+  "version": "9.4.3-lineaje-01",
   "description": "Modern, fast, powerful node.js web framework",
   "homepage": "https://nestjs.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nestjs/nest.git"
+    "url": "https://github.com/lineaje-labs-gos/nestjs-nest"
   },
   "funding": {
     "type": "opencollective",
     "url": "https://opencollective.com/nest"
   },
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "author": "Kamil Mysliwiec",
   "scripts": {
     "build": "tsc -b -v packages",
